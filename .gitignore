@@ -1,0 +1,58 @@
+.idea/*
+.vscode/*
+
+# Environment variables (secrets)
+.env
+
+venv/*
+wsl_env/*
+.venv/*
+
+data/*
+results/*
+tmp/*
+uploader/upload_data/*
+
+# Local app settings
+common/config.json
+
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+config.py
+
+uploader/tmp/
+uploader/cli/tmp/
+
+# log
+log/
+
+# pyinstaller generate files and directories
+*.spec
+
+build/*
+dist/*
+
+*.exe
+
+# pytest coverage
+.pytest_cache/*
+.coverage
+
+# pytest html
+htmlcov/*
+
+uploader/upload_data/*
+
+# Claude IDE settings
+.claude/settings.local.json
+.codex/
+
+# Uploader logs
+uploader-log/
+
+# Test outputs
+tests/test_splitter/test_outputs/
+tests/test_splitter/temp_test/

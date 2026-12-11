@@ -1,0 +1,21 @@
+{
+  "General": {
+    "DEFAULT_COURSE": 1,
+    "LAST_PAGE_VIEW_ORDER": 0,
+    "input_dir": "data",
+    "splitter_output_dir": "",
+    "splitter_ai_provider": "anthropic",
+    "splitter_last_selected_file": "",
+    "splitter_chat_history_dir": ""
+  },
+  "Splitter": {
+    "default_thumbnail_interval": 5,
+    "default_workers": 8,
+    "ai_suggestion_enabled": true,
+    "max_transcribe_wait_time": 3600
+  },
+  "Uploader": {
+    "upload_timeout": 300,
+    "retry_count": 3
+  }
+}

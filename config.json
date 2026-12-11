@@ -1,0 +1,14 @@
+{
+  "General": {
+    "DEFAULT_COURSE": 1,
+    "LAST_PAGE_VIEW_ORDER": 0
+  },
+  "Splitter": {
+    "default_thumbnail_interval": 5,
+    "workers": 8
+  },
+  "Uploader": {
+    "upload_timeout": 300,
+    "retry_count": 3
+  }
+}
